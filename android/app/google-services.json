@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "844738447624",
+    "project_id": "trademoreapp",
+    "storage_bucket": "trademoreapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844738447624:android:254970823c25fa4cb3c4bd",
+        "android_client_info": {
+          "package_name": "com.example.trademore_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "844738447624-qi0e4edlgqk6liot5ll0nv7s62g73bcv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVto5RgwAunAQZ4z0lJn08xvlx1LF6sHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "844738447624-qi0e4edlgqk6liot5ll0nv7s62g73bcv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,12 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/.dart_tool": true,
+    "**/.idea": true,
+    "**/build": true,
+    "**/.gradle": true,
+    "**/local.properties": true,
+    "**/Pods": true,
+    "**/.metadata": true
+  }
+}
